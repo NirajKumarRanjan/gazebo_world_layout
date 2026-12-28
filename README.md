@@ -165,7 +165,14 @@ In the command-line, enter following one after another
 cd ~/catkin_ws/src
 git clone https://github.com/NirajKumarRanjan/ddwmr_SLAM_NAV
 ```
+The TF tree for design, simulate, SLAM:gmapping and ROS-navigation are as follows:
+![URDF Rviz TF Tree](01_simple_urdf_rviz.png)
 
+![Gazebo simulation custom/empty world TF tree](02_urdf_gazebo.png)
+
+![Gazebo simulation SLAM TF tree](03_gazebo_gmapping.png)
+
+![Gazebo simulation Navigation TF tree](04_gazebo_amcl_navigation.png)
 
 
 
